@@ -18,3 +18,5 @@
 HTML [█████░░░░░] 50%
 Linux / Bash [████░░░░░░] 40%
 Git / GitHub [█████░░░░░] 50%
+
+See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
