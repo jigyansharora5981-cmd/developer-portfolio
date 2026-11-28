@@ -1,5 +1,5 @@
 cat > README.md << 'RDEOF'
-# [Your Full Name] - Developer Portfolio
+# Prateek Yadav - Developer Portfolio
 
 > BCA (AI & Data Science) Student | K.R. Mangalam University, Gurugram | Batch 2026-29
 
